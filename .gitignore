@@ -1,0 +1,20 @@
+# Ignore captured and annotated image folders
+captured_images/
+detections/
+
+# Ignore raw images if placed in root
+*.jpg
+*.png
+*.jpeg
+
+# Ignore ONNX and PyTorch model files (large files)
+models/
+*.onnx
+*.pt
+
+# Ignore Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
