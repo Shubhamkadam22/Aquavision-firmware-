@@ -7,27 +7,8 @@
 ## 📌 High-Level Firmware Flow
 
 When the Raspberry Pi 5 powers on, the firmware runs as a continuous, non-blocking loop across five distinct operational phases:
-
-```markdown
-# 🌊 Aquavision Firmware — Operational Flow
-
-> **Execution Lifecycle & System Dynamics**
-
 ---
 
-## 📌 High-Level Firmware Flow
-
-When the Raspberry Pi 5 powers on, the firmware runs as a continuous, non-blocking loop across five distinct operational phases:
-
-
-```
-# 🌊 Aquavision Firmware — Operational Flow
-
-> **Execution Lifecycle & System Dynamics**
-
----
-
-### 📌 High-Level Firmware Flow
 
 * **Phase 1: Boot & Initialization**  
   *Loads configs, opens APM 2.8 serial port, loads YOLO model, warms up camera.*
